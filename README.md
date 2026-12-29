@@ -1,0 +1,1 @@
+# GS2InitItemDjinnLinkEventsFromGS1Hack
